@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Custom Signal Detector Packs (JSON) — Keeview v6.0.0</title>
+  <meta name="description" content="Shareable, ReDoS-safe JSON signal detector packs for AI stacks, B2B GTM intent pixels, and privacy compliance platforms.">
+  <link rel="canonical" href="https://wysrocket.github.io/keeview-site/detectors.html">
+  <meta property="og:title" content="Custom Signal Detector Packs (JSON) — Keeview v6.0.0">
+  <meta property="og:description" content="Shareable, ReDoS-safe JSON signal detector packs for AI stacks, B2B GTM intent pixels, and privacy compliance platforms.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wysrocket.github.io/keeview-site/detectors.html">
+  <style>
+  :root{--bg:#0b1020;--card:#121933;--fg:#e8ecf8;--muted:#9aa5c4;--accent:#60a5fa;--border:#233056}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:1040px;margin:0 auto;padding:28px 20px}
+  header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);padding-bottom:16px;margin-bottom:28px;flex-wrap:wrap;gap:12px}
+  nav{display:flex;gap:18px;font-size:14px}
+  .hero{padding:24px 0 32px}
+  .hero h1{font-size:clamp(28px,4vw,42px);margin:0 0 12px;line-height:1.15}
+  .hero p{color:var(--muted);max-width:680px;font-size:17px;margin:0 0 20px}
+  .badges{display:flex;gap:10px;flex-wrap:wrap}
+  .badge{background:var(--card);border:1px solid var(--border);padding:8px 14px;border-radius:8px;font-size:13px;font-weight:600}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:20px 0}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+  .card h3{margin:0 0 6px;font-size:18px}
+  .muted{color:var(--muted);font-size:14px}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--border);border-radius:10px;overflow:hidden;margin:16px 0}
+  th,td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:left;font-size:14px}
+  th{background:#172142;color:#cbd5f5;font-weight:600}
+  pre{background:#090d1a;border:1px solid var(--border);border-radius:8px;padding:12px;overflow:auto;font-size:12px;color:#cbd5f5}
+  footer{border-top:1px solid var(--border);margin-top:40px;padding-top:18px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+  
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <strong>Keeview v6.0.0</strong>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a href="benchmarks.html">Industry Benchmarks</a>
+        <a href="detectors.html">Detector Packs</a>
+      </nav>
+    </header>
+    
+    <h1>Shareable JSON Detector Packs</h1>
+    <p class="muted">Import any pack below directly into Keeview Dashboard → Detectors.</p>
+    <div class="card">
+    <h3>AI &amp; LLM Stack (4 rules)</h3>
+    <p class="muted">Detects AI SDKs, LLM chatbots, and agentic discovery markers.</p>
+    <pre>{
+  &quot;schema&quot;: &quot;keeview-detector-pack-v1&quot;,
+  &quot;packId&quot;: &quot;ai-agents-llm&quot;,
+  &quot;name&quot;: &quot;AI &amp; LLM Stack&quot;,
+  &quot;author&quot;: &quot;Keeview Core&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;description&quot;: &quot;Detects AI SDKs, LLM chatbots, and agentic discovery markers.&quot;,
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;ai-intercom-fin&quot;,
+      &quot;name&quot;: &quot;Intercom Fin AI&quot;,
+      &quot;category&quot;: &quot;AI Agent&quot;,
+      &quot;target&quot;: &quot;any&quot;,
+      &quot;matchMode&quot;: &quot;contains&quot;,
+      &quot;pattern&quot;: &quot;intercom&quot;,
+      &quot;weight&quot;: 2,
+      &quot;badgeColor&quot;: &quot;#6366f1&quot;,
+      &quot;enabled&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;ai-vercel-sdk&quot;,
+      &quot;name&quot;: &quot;Vercel AI SDK&quot;,
+      &quot;category&quot;: &quot;AI SDK&quot;,
+      &quot;target&quot;: &quot;scripts&quot;,
+      &quot;matchMode&quot;: &quot;regex&quot;,
+      &quot;pattern&quot;: &quot;\\bvercel[-_]?ai\\b|ai\\/rsc&quot;,
+      &quot;weight&quot;: 3,
+      &quot;badgeColor&quot;: &quot;#111827&quot;,
+      &quot;enabled&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;ai-llms-txt&quot;,
+      &quot;name&quot;: &quot;llms.txt Ready&quot;,
+      &quot;category&quot;: &quot;AI Discovery&quot;,
+      &quot;target&quot;: &quot;html&quot;,
+      &quot;matchMode&quot;: &quot;contains&quot;,
+      &quot;pattern&quot;: &quot;llms.txt&quot;,
+      &quot;weight&quot;: 2,
+      &quot;badgeColor&quot;: &quot;#0ea5e9&quot;,
+      &quot;enabled&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;ai-openai-hint&quot;,
+      &quot;name&quot;: &quot;OpenAI Integration&quot;,
+      &quot;category&quot;: &quot;AI SDK&quot;,
+      &quot;target&quot;: &quot;any&quot;,
+      &quot;matchMode&quot;: &quot;regex&quot;,
+      &quot;pattern&quot;: &quot;\\bopenai\\b|chatgpt-widget&quot;,
+      &quot;weight&quot;: 2,
+      &quot;badgeColor&quot;: &quot;#10b981&quot;,
+      &quot;enabled&quot;: true
+    }
+  ]
+}</pre>
+  </div>
+<div class="card">
+    <h3>B2B GTM &amp; Revenue Signals (4 rules)</h3>
+    <p class="muted">Spots enterprise sales motions, intent pixels, and trust centers.</p>
+    <pre>{
+  &quot;schema&quot;: &quot;keeview-detector-pack-v1&quot;,
+  &quot;packId&quot;: &quot;b2b-gtm-intent&quot;,
+  &quot;name&quot;: &quot;B2B GTM &amp; Revenue Signals&quot;,
+  &quot;author&quot;: &quot;Keeview Core&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;description&quot;: &quot;Spots enterprise sales motions, intent pixels, and trust centers.&quot;,
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;gtm-6sense&quot;,
+      &quot;name&quot;: &quot;6sense Intent&quot;,
+      &quot;category&quot;: &quot;ABM&quot;,
+      &quot;target&quot;: &quot;scripts&quot;,
+      &quot;matchMode&quot;: &quot;contains&quot;,
+      &quot;pattern&quot;: &quot;6sc.co&quot;,
+      &quot;weight&quot;: 3,
+      &quot;badgeColor&quot;: &quot;#7c3aed&quot;,
+      &quot;enabled&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;gtm-clearbit&quot;,
+      &quot;name&quot;: &quot;Clearbit Reveal&quot;,
+      &quot;category&quot;: &quot;ABM&quot;,
+      &quot;target&quot;: &quot;scripts&quot;,
+      &quot;matchMode&quot;: &quot;contains&quot;,
+      &quot;pattern&quot;: &quot;clearbit&quot;,
+      &quot;weight&quot;: 2,
+      &quot;badgeColor&quot;: &quot;#2563eb&quot;,
+      &quot;enabled&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;gtm-trust-soc2&quot;,
+      &quot;name&quot;: &quot;SOC2 / Trust Center&quot;,
+      &quot;category&quot;: &quot;Enterprise&quot;,
+      &quot;target&quot;: &quot;html&quot;,
+      &quot;matchMode&quot;: &quot;regex&quot;,
+      &quot;pattern&quot;: &quot;\\bsoc\\s*2\\b|vanta|drata|trust-center&quot;,
+      &quot;weight&quot;: 2,
+      &quot;badgeColor&quot;: &quot;#059669&quot;,
+      &quot;enabled&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;gtm-calendly-chili&quot;,
+      &quot;name&quot;: &quot;Demo Booking Widget&quot;,
+      &quot;category&quot;: &quot;Sales&quot;,
+      &quot;target&quot;: &quot;any&quot;,
+      &quot;matchMode&quot;: &quot;regex&quot;,
+      &quot;pattern&quot;: &quot;calendly|chilipiper|hubspot-meetings&quot;,
+      &quot;weight&quot;: 2,
+      &quot;badgeColor&quot;: &quot;#d97706&quot;,
+      &quot;enabled&quot;: true
+    }
+  ]
+}</pre>
+  </div>
+<div class="card">
+    <h3>Privacy &amp; Consent Tech (4 rules)</h3>
+    <p class="muted">Identifies CMP banners and privacy preference platforms.</p>
+    <pre>{
+  &quot;schema&quot;: &quot;keeview-detector-pack-v1&quot;,
+  &quot;packId&quot;: &quot;privacy-compliance&quot;,
+  &quot;name&quot;: &quot;Privacy &amp; Consent Tech&quot;,
+  &quot;author&quot;: &quot;Keeview Core&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;description&quot;: &quot;Identifies CMP banners and privacy preference platforms.&quot;,
+  &quot;rules&quot;: [
+    {
+      &quot;id&quot;: &quot;cmp-onetrust&quot;,
+      &quot;name&quot;: &quot;OneTrust CMP&quot;,
+      &quot;category&quot;: &quot;Privacy&quot;,
+      &quot;target&quot;: &quot;any&quot;,
+      &quot;matchMode&quot;: &quot;contains&quot;,
+      &quot;pattern&quot;: &quot;onetrust&quot;,
+      &quot;weight&quot;: 2,
+      &quot;badgeColor&quot;: &quot;#16a34a&quot;,
+      &quot;enabled&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;cmp-cookiebot&quot;,
+      &quot;name&quot;: &quot;Cookiebot&quot;,
+      &quot;category&quot;: &quot;Privacy&quot;,
+      &quot;target&quot;: &quot;any&quot;,
+      &quot;matchMode&quot;: &quot;contains&quot;,
+      &quot;pattern&quot;: &quot;cookiebot&quot;,
+      &quot;weight&quot;: 2,
+      &quot;badgeColor&quot;: &quot;#0284c7&quot;,
+      &quot;enabled&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;cmp-didomi&quot;,
+      &quot;name&quot;: &quot;Didomi CMP&quot;,
+      &quot;category&quot;: &quot;Privacy&quot;,
+      &quot;target&quot;: &quot;any&quot;,
+      &quot;matchMode&quot;: &quot;contains&quot;,
+      &quot;pattern&quot;: &quot;didomi&quot;,
+      &quot;weight&quot;: 2,
+      &quot;badgeColor&quot;: &quot;#9333ea&quot;,
+      &quot;enabled&quot;: true
+    },
+    {
+      &quot;id&quot;: &quot;cmp-gpc&quot;,
+      &quot;name&quot;: &quot;GPC / Privacy Choices&quot;,
+      &quot;category&quot;: &quot;Privacy&quot;,
+      &quot;target&quot;: &quot;html&quot;,
+      &quot;matchMode&quot;: &quot;regex&quot;,
+      &quot;pattern&quot;: &quot;your privacy choices|do not sell or share&quot;,
+      &quot;weight&quot;: 1,
+      &quot;badgeColor&quot;: &quot;#475569&quot;,
+      &quot;enabled&quot;: true
+    }
+  ]
+}</pre>
+  </div>
+  
+    <footer>
+      <span>Keeview Browser Intelligence · v6.0.0</span>
+      <span>Privacy-first MV3 extension for Chrome, Edge, Firefox &amp; Safari</span>
+    </footer>
+  </div>
+</body>
+</html>
