@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <title>Keeview Companion PWA v10.0.0</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --text:#f8fafc; --muted:#94a3b8; --accent:#3b82f6; --border:#334155; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); padding:20px; }
+    .wrap { max-width:760px; margin:0 auto; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px; margin-bottom:14px; }
+    h1 { margin:0 0 6px; font-size:22px; }
+    p.muted { margin:0 0 12px; color:var(--muted); font-size:14px; }
+    input, textarea, button { width:100%; padding:10px 12px; border-radius:8px; border:1px solid var(--border); background:#0b1220; color:var(--text); font-size:14px; margin-bottom:10px; }
+    button { background:var(--accent); border:none; font-weight:600; cursor:pointer; }
+    .row { display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px solid var(--border); font-size:14px; }
+    .pill { font-size:12px; color:#93c5fd; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Keeview Cross-Device Companion PWA</h1>
+      <p class="muted">Offline-first viewer for AES-256-GCM Keeview sync vaults (v10.0.0). Decryption happens 100% locally in Web Crypto.</p>
+      <input id="vaultFile" type="file" accept=".json">
+      <textarea id="vaultJson" rows="4" placeholder="Or paste encrypted keeview.sync.v1 JSON envelope..."></textarea>
+      <input id="vaultPass" type="password" placeholder="Sync vault passphrase">
+      <button id="unlockBtn" type="button">Decrypt Vault Locally</button>
+      <p id="status" class="muted">Ready (offline-capable).</p>
+    </div>
+    <div id="results" class="card" hidden></div>
+  </div>
+  <script>
+    if ("serviceWorker" in navigator) { navigator.serviceWorker.register("./sw.js").catch(() => {}); }
+    function b64ToBytes(b64) { const s = atob(b64); const a = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) a[i] = s.charCodeAt(i); return a; }
+    async function decryptEnvelope(env, pass) {
+      const salt = b64ToBytes(env.salt);
+      const iv = b64ToBytes(env.iv);
+      const ct = b64ToBytes(env.ciphertext);
+      const baseKey = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"]);
+      const aesKey = await crypto.subtle.deriveKey({ name: "PBKDF2", salt, iterations: env.iterations || 120000, hash: "SHA-256" }, baseKey, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+      const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv }, aesKey, ct);
+      return JSON.parse(new TextDecoder().decode(plain));
+    }
+    const fileEl = document.getElementById("vaultFile");
+    const jsonEl = document.getElementById("vaultJson");
+    fileEl.addEventListener("change", async () => {
+      const f = fileEl.files?.[0];
+      if (f) jsonEl.value = await f.text();
+    });
+    document.getElementById("unlockBtn").addEventListener("click", async () => {
+      const status = document.getElementById("status");
+      const out = document.getElementById("results");
+      try {
+        const env = JSON.parse(jsonEl.value);
+        const data = await decryptEnvelope(env, document.getElementById("vaultPass").value);
+        const pinned = Array.isArray(data.kw_pinned) ? data.kw_pinned : [];
+        out.textContent = "";
+        const h = document.createElement("h2");
+        h.textContent = "Decrypted Watchlist (" + pinned.length + " domains)";
+        out.appendChild(h);
+        for (const host of pinned) {
+          const r = document.createElement("div");
+          r.className = "row";
+          const s1 = document.createElement("span"); s1.textContent = String(host);
+          const s2 = document.createElement("span"); s2.className = "pill"; s2.textContent = "synced";
+          r.append(s1, s2);
+          out.appendChild(r);
+        }
+        out.hidden = false;
+        status.textContent = "Unlocked vault locally (" + Object.keys(data).length + " keys).";
+      } catch (err) {
+        status.textContent = "Unlock failed: " + (err?.message || err);
+      }
+    });
+  </script>
+</body>
+</html>

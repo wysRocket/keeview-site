@@ -1,0 +1,452 @@
+{
+  "schema": "keeview-community-registry-v1",
+  "version": "10.0.0",
+  "generatedAt": "2026-12-19",
+  "entryCount": 9,
+  "manifestSha256": "91b7c3b5d3c8c3c5bb92aea4fc5dcc4062a97a09337fc4933948b7ae42395e8a",
+  "entries": [
+    {
+      "kind": "detector-pack",
+      "id": "ai-agents-llm",
+      "name": "AI & LLM Stack",
+      "version": "1.0.0",
+      "author": "Keeview Core",
+      "description": "Detects AI SDKs, LLM chatbots, and agentic discovery markers.",
+      "tags": [
+        "detector-pack"
+      ],
+      "ruleCount": 4,
+      "sha256": "8b52c3e765103fe4c96de6a296f0c26fc58f5f1ce6c077ea492ca780e8e35f54",
+      "payload": {
+        "schema": "keeview-detector-pack-v1",
+        "packId": "ai-agents-llm",
+        "name": "AI & LLM Stack",
+        "author": "Keeview Core",
+        "version": "1.0.0",
+        "description": "Detects AI SDKs, LLM chatbots, and agentic discovery markers.",
+        "rules": [
+          {
+            "id": "ai-intercom-fin",
+            "name": "Intercom Fin AI",
+            "category": "AI Agent",
+            "target": "any",
+            "matchMode": "contains",
+            "pattern": "intercom",
+            "weight": 2,
+            "badgeColor": "#6366f1",
+            "enabled": true
+          },
+          {
+            "id": "ai-vercel-sdk",
+            "name": "Vercel AI SDK",
+            "category": "AI SDK",
+            "target": "scripts",
+            "matchMode": "regex",
+            "pattern": "\\bvercel[-_]?ai\\b|ai\\/rsc",
+            "weight": 3,
+            "badgeColor": "#111827",
+            "enabled": true
+          },
+          {
+            "id": "ai-llms-txt",
+            "name": "llms.txt Ready",
+            "category": "AI Discovery",
+            "target": "html",
+            "matchMode": "contains",
+            "pattern": "llms.txt",
+            "weight": 2,
+            "badgeColor": "#0ea5e9",
+            "enabled": true
+          },
+          {
+            "id": "ai-openai-hint",
+            "name": "OpenAI Integration",
+            "category": "AI SDK",
+            "target": "any",
+            "matchMode": "regex",
+            "pattern": "\\bopenai\\b|chatgpt-widget",
+            "weight": 2,
+            "badgeColor": "#10b981",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "detector-pack",
+      "id": "b2b-gtm-intent",
+      "name": "B2B GTM & Revenue Signals",
+      "version": "1.0.0",
+      "author": "Keeview Core",
+      "description": "Spots enterprise sales motions, intent pixels, and trust centers.",
+      "tags": [
+        "detector-pack"
+      ],
+      "ruleCount": 4,
+      "sha256": "5ecfbbe94220f205067d274b0e9f9d02cdc9239921a1c0e3945e8f0bb0e108a7",
+      "payload": {
+        "schema": "keeview-detector-pack-v1",
+        "packId": "b2b-gtm-intent",
+        "name": "B2B GTM & Revenue Signals",
+        "author": "Keeview Core",
+        "version": "1.0.0",
+        "description": "Spots enterprise sales motions, intent pixels, and trust centers.",
+        "rules": [
+          {
+            "id": "gtm-6sense",
+            "name": "6sense Intent",
+            "category": "ABM",
+            "target": "scripts",
+            "matchMode": "contains",
+            "pattern": "6sc.co",
+            "weight": 3,
+            "badgeColor": "#7c3aed",
+            "enabled": true
+          },
+          {
+            "id": "gtm-clearbit",
+            "name": "Clearbit Reveal",
+            "category": "ABM",
+            "target": "scripts",
+            "matchMode": "contains",
+            "pattern": "clearbit",
+            "weight": 2,
+            "badgeColor": "#2563eb",
+            "enabled": true
+          },
+          {
+            "id": "gtm-trust-soc2",
+            "name": "SOC2 / Trust Center",
+            "category": "Enterprise",
+            "target": "html",
+            "matchMode": "regex",
+            "pattern": "\\bsoc\\s*2\\b|vanta|drata|trust-center",
+            "weight": 2,
+            "badgeColor": "#059669",
+            "enabled": true
+          },
+          {
+            "id": "gtm-calendly-chili",
+            "name": "Demo Booking Widget",
+            "category": "Sales",
+            "target": "any",
+            "matchMode": "regex",
+            "pattern": "calendly|chilipiper|hubspot-meetings",
+            "weight": 2,
+            "badgeColor": "#d97706",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "detector-pack",
+      "id": "privacy-compliance",
+      "name": "Privacy & Consent Tech",
+      "version": "1.0.0",
+      "author": "Keeview Core",
+      "description": "Identifies CMP banners and privacy preference platforms.",
+      "tags": [
+        "detector-pack"
+      ],
+      "ruleCount": 4,
+      "sha256": "25d65f37e987dba74ec6be27d7dd42fabb2181191b7fb6d5eceb62edc6daf4c7",
+      "payload": {
+        "schema": "keeview-detector-pack-v1",
+        "packId": "privacy-compliance",
+        "name": "Privacy & Consent Tech",
+        "author": "Keeview Core",
+        "version": "1.0.0",
+        "description": "Identifies CMP banners and privacy preference platforms.",
+        "rules": [
+          {
+            "id": "cmp-onetrust",
+            "name": "OneTrust CMP",
+            "category": "Privacy",
+            "target": "any",
+            "matchMode": "contains",
+            "pattern": "onetrust",
+            "weight": 2,
+            "badgeColor": "#16a34a",
+            "enabled": true
+          },
+          {
+            "id": "cmp-cookiebot",
+            "name": "Cookiebot",
+            "category": "Privacy",
+            "target": "any",
+            "matchMode": "contains",
+            "pattern": "cookiebot",
+            "weight": 2,
+            "badgeColor": "#0284c7",
+            "enabled": true
+          },
+          {
+            "id": "cmp-didomi",
+            "name": "Didomi CMP",
+            "category": "Privacy",
+            "target": "any",
+            "matchMode": "contains",
+            "pattern": "didomi",
+            "weight": 2,
+            "badgeColor": "#9333ea",
+            "enabled": true
+          },
+          {
+            "id": "cmp-gpc",
+            "name": "GPC / Privacy Choices",
+            "category": "Privacy",
+            "target": "html",
+            "matchMode": "regex",
+            "pattern": "your privacy choices|do not sell or share",
+            "weight": 1,
+            "badgeColor": "#475569",
+            "enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "kind": "detector-pack",
+      "id": "ecom-cro-signals",
+      "name": "E-Commerce CRO & Checkout Stack",
+      "version": "1.0.0",
+      "author": "Keeview Community",
+      "description": "Detects subscription billing, reviews, upsell widgets, and headless commerce layers.",
+      "tags": [
+        "detector-pack"
+      ],
+      "ruleCount": 3,
+      "sha256": "48c8471196f5b5adc7daa76faeff58254e6518252924318777000a3ae7eeee12",
+      "payload": {
+        "schema": "keeview-detector-pack-v1",
+        "packId": "ecom-cro-signals",
+        "name": "E-Commerce CRO & Checkout Stack",
+        "author": "Keeview Community",
+        "version": "1.0.0",
+        "description": "Detects subscription billing, reviews, upsell widgets, and headless commerce layers.",
+        "rules": [
+          {
+            "id": "cro-recharge",
+            "name": "Recharge Subscriptions",
+            "category": "Commerce",
+            "target": "scripts",
+            "matchMode": "contains",
+            "pattern": "rechargepayments",
+            "weight": 3,
+            "badgeColor": "#10b981"
+          },
+          {
+            "id": "cro-yotpo",
+            "name": "Yotpo Reviews",
+            "category": "Commerce",
+            "target": "scripts",
+            "matchMode": "contains",
+            "pattern": "staticw2.yotpo",
+            "weight": 2,
+            "badgeColor": "#0ea5e9"
+          },
+          {
+            "id": "cro-klaviyo",
+            "name": "Klaviyo Lifecycle",
+            "category": "Marketing",
+            "target": "scripts",
+            "matchMode": "contains",
+            "pattern": "klaviyo",
+            "weight": 3,
+            "badgeColor": "#22c55e"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "detector-pack",
+      "id": "devtools-plg-signals",
+      "name": "DevTools & PLG Documentation Stack",
+      "version": "1.0.0",
+      "author": "Keeview Community",
+      "description": "Identifies modern docs engines, interactive API sandboxes, and feature-flag SDKs.",
+      "tags": [
+        "detector-pack"
+      ],
+      "ruleCount": 3,
+      "sha256": "9f4b5d41c6d04d6017e92a824c329433b2e61759e2cbb9139bf3fbe487f9cd00",
+      "payload": {
+        "schema": "keeview-detector-pack-v1",
+        "packId": "devtools-plg-signals",
+        "name": "DevTools & PLG Documentation Stack",
+        "author": "Keeview Community",
+        "version": "1.0.0",
+        "description": "Identifies modern docs engines, interactive API sandboxes, and feature-flag SDKs.",
+        "rules": [
+          {
+            "id": "plg-mintlify",
+            "name": "Mintlify Docs",
+            "category": "Docs",
+            "target": "html",
+            "matchMode": "contains",
+            "pattern": "mintlify",
+            "weight": 3,
+            "badgeColor": "#14b8a6"
+          },
+          {
+            "id": "plg-readme",
+            "name": "ReadMe API Hub",
+            "category": "Docs",
+            "target": "html",
+            "matchMode": "contains",
+            "pattern": "readme-io",
+            "weight": 2,
+            "badgeColor": "#3b82f6"
+          },
+          {
+            "id": "plg-launchdarkly",
+            "name": "LaunchDarkly Flags",
+            "category": "DevTools",
+            "target": "scripts",
+            "matchMode": "contains",
+            "pattern": "launchdarkly",
+            "weight": 3,
+            "badgeColor": "#6366f1"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "playbook",
+      "id": "seo",
+      "name": "SEO & Content Strategist",
+      "version": "1.0.0",
+      "author": "Keeview",
+      "description": "Highlights fast-moving organic domains, Core Web Vitals, and on-page SEO gaps.",
+      "tags": [
+        "playbook",
+        "seo"
+      ],
+      "ruleCount": 0,
+      "sha256": "0f0a5038881e402547f9ae87fe020963a1b2cb6ca9553c8ea4d3528b1ea86c9d",
+      "payload": {
+        "id": "seo",
+        "name": "SEO & Content Strategist",
+        "description": "Highlights fast-moving organic domains, Core Web Vitals, and on-page SEO gaps.",
+        "minVisits": 10000,
+        "sortKey": "momPct",
+        "sortDir": -1,
+        "aiMode": "seo",
+        "enabledFormulas": [
+          "growth_velocity"
+        ],
+        "checklist": [
+          "Filter domains with 10K+ visits sorted by MoM momentum",
+          "Run On-Page SEO Audit & CrUX Web Vitals on top movers",
+          "Check robots.txt AI-crawler blocks & canonical posture",
+          "Compare 12M indexed growth trends across top 5 competitors",
+          "Export Markdown report or Obsidian notes for content roadmap"
+        ]
+      }
+    },
+    {
+      "kind": "playbook",
+      "id": "sdr",
+      "name": "Sales / SDR Prospecting",
+      "version": "1.0.0",
+      "author": "Keeview",
+      "description": "Qualifies accounts by estimated revenue, tech stack buying signals, and CRM push.",
+      "tags": [
+        "playbook",
+        "sdr"
+      ],
+      "ruleCount": 0,
+      "sha256": "775c6d8888d1c885d1179437f14878a882ee14abb30c34c3bedf5762edb9a811",
+      "payload": {
+        "id": "sdr",
+        "name": "Sales / SDR Prospecting",
+        "description": "Qualifies accounts by estimated revenue, tech stack buying signals, and CRM push.",
+        "minVisits": 100000,
+        "sortKey": "formula:est_revenue",
+        "sortDir": -1,
+        "aiMode": "sales",
+        "enabledFormulas": [
+          "est_revenue",
+          "growth_velocity"
+        ],
+        "checklist": [
+          "Tune CR % and AOV $ assumptions in Formulas for your ICP",
+          "Filter by target tech stack (e.g. Stripe, Shopify, Next.js)",
+          "Generate Sales / SDR AI Brief for personalized outreach hooks",
+          "Check DNS/MX provider & security posture for enterprise readiness",
+          "Push qualified accounts directly to HubSpot, Pipedrive, or Airtable"
+        ]
+      }
+    },
+    {
+      "kind": "playbook",
+      "id": "investor",
+      "name": "Investor / VC Diligence",
+      "version": "1.0.0",
+      "author": "Keeview",
+      "description": "Tracks category leaders, 36-month demand trajectories, and rank milestone alerts.",
+      "tags": [
+        "playbook",
+        "investor"
+      ],
+      "ruleCount": 0,
+      "sha256": "c917422154671ee531c2435bf52e57d957ff91f7f3fc7e4f53b01ae9eee3adcd",
+      "payload": {
+        "id": "investor",
+        "name": "Investor / VC Diligence",
+        "description": "Tracks category leaders, 36-month demand trajectories, and rank milestone alerts.",
+        "minVisits": 100000,
+        "sortKey": "formula:growth_velocity",
+        "sortDir": -1,
+        "aiMode": "investor",
+        "enabledFormulas": [
+          "est_revenue",
+          "growth_velocity",
+          "media_value"
+        ],
+        "checklist": [
+          "Switch Multi-Domain Trend Overlay to 36M Indexed (100) view",
+          "Sort by Growth Velocity to surface breakout category winners",
+          "Enable Rank Milestone & Tech Stack alerts on portfolio watchlist",
+          "Generate Investor Diligence AI Briefs for IC memo prep",
+          "Export Executive HTML Report for partner review"
+        ]
+      }
+    },
+    {
+      "kind": "playbook",
+      "id": "researcher",
+      "name": "Market & Competitive Researcher",
+      "version": "1.0.0",
+      "author": "Keeview",
+      "description": "Structures wide 50-domain landscape scans, folders, and knowledge-base exports.",
+      "tags": [
+        "playbook",
+        "researcher"
+      ],
+      "ruleCount": 0,
+      "sha256": "1705ee76eab51cb499b77fe4feb0a894f28562231ac694ff8eb7b143e6ee8b5b",
+      "payload": {
+        "id": "researcher",
+        "name": "Market & Competitive Researcher",
+        "description": "Structures wide 50-domain landscape scans, folders, and knowledge-base exports.",
+        "minVisits": 0,
+        "sortKey": "visitsNum",
+        "sortDir": -1,
+        "aiMode": "executive",
+        "enabledFormulas": [
+          "growth_velocity",
+          "media_value"
+        ],
+        "checklist": [
+          "Run Wide Batch Checker on up to 50 category domains",
+          "Organize domains into Watchlist folders & save custom views",
+          "Record a timed Research Sprint to log all evaluated sites",
+          "Export Shareable Cards v2 or Notion/Obsidian callout snippets",
+          "Download Sprint Debrief Markdown for archive"
+        ]
+      }
+    }
+  ]
+}

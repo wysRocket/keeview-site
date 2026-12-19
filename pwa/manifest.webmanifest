@@ -1,0 +1,10 @@
+{
+  "name": "Keeview Companion PWA",
+  "short_name": "Keeview",
+  "description": "Offline-first companion to inspect Keeview AES-256-GCM encrypted sync vaults on mobile and desktop.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "icons": []
+}
