@@ -1,5 +1,5 @@
 {
-  "version": "1.28.0",
+  "version": "1.29.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,14 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.29.0",
+      "title": "SEO & Structured Data (JSON-LD / OpenGraph / Canonical) Validator",
+      "items": [
+        "Validates title, meta description, canonical, OpenGraph/Twitter cards, JSON-LD @graph/@type blocks, and H1/lang/viewport via src/audit-seo-schema.js",
+        "Workbench Validate SEO & Schema button, CLI seo-schema command (24th), and MCP keeview_seo_schema tool (19th)"
+      ]
+    },
     {
       "version": "1.28.0",
       "title": "Remediation Priority Matrix (Impact vs. Effort)",
