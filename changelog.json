@@ -1,5 +1,5 @@
 {
-  "version": "1.37.0",
+  "version": "1.38.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.38.0",
+      "title": "PWA & Offline Readiness + Internationalization (hreflang) Auditors",
+      "items": [
+        "Audits Web App Manifest, 192/512/maskable icons, Service Worker offline fallback & secure context via src/audit-pwa-readiness.js",
+        "Validates html[lang], UTF-8, BCP-47 hreflang clusters, reciprocal return links, x-default & canonicals via src/audit-i18n-hreflang.js",
+        "Workbench buttons, CLI pwa-readiness & i18n commands (33rd & 34th), and MCP keeview_pwa_readiness & keeview_i18n tools (28th & 29th)"
+      ]
+    },
     {
       "version": "1.37.0",
       "title": "Carbon & Green Web Efficiency Estimator",
