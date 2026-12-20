@@ -1,5 +1,5 @@
 {
-  "version": "1.36.0",
+  "version": "1.37.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,14 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.37.0",
+      "title": "Carbon & Green Web Efficiency Estimator",
+      "items": [
+        "Estimates per-view & annual CO2 emissions, green hosting, transfer weight, compression, caching, modern images & autoplay video impact via src/audit-green-web.js",
+        "Workbench Estimate Carbon & Green Web button, CLI green-web command (32nd), and MCP keeview_green_web tool (27th)"
+      ]
+    },
     {
       "version": "1.36.0",
       "title": "Tech Stack & Supply-Chain Dependency Risk Auditor",
