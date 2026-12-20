@@ -1,5 +1,5 @@
 {
-  "version": "1.32.0",
+  "version": "1.33.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,14 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.33.0",
+      "title": "TLS / Certificate & Mixed-Content Hygiene Auditor",
+      "items": [
+        "Audits TLS protocol version, cert expiry window, HSTS preload/subdomains, mixed-content assets, redirect & OCSP/CAA via src/audit-tls-hygiene.js",
+        "Workbench Audit TLS & Mixed Content button, CLI tls-hygiene command (28th), and MCP keeview_tls_hygiene tool (23rd)"
+      ]
+    },
     {
       "version": "1.32.0",
       "title": "Core Web Vitals & Asset Budget Analyzer",
