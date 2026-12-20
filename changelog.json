@@ -1,5 +1,5 @@
 {
-  "version": "1.45.0",
+  "version": "1.46.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.46.0",
+      "title": "Media & Image Optimization (AVIF/WebP & CLS) + Mobile UX & Tap-Target Readiness",
+      "items": [
+        "Audits AVIF/WebP delivery, explicit CLS dimensions, oversized images, srcset/sizes & immutable media caching via src/audit-media-images.js",
+        "Audits responsive viewport meta, pinch-zoom accessibility, >=44px tap targets, horizontal overflow & safe-area insets via src/audit-mobile-ux.js",
+        "Workbench buttons, CLI media-images & mobile-ux commands (49th & 50th), and MCP keeview_media_images & keeview_mobile_ux tools (44th & 45th)"
+      ]
+    },
     {
       "version": "1.45.0",
       "title": "WebSocket & SSE Real-Time Security + Error-Page, Source-Map & Debug Hygiene",
