@@ -1,5 +1,5 @@
 {
-  "version": "1.30.0",
+  "version": "1.31.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,14 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.31.0",
+      "title": "Cookie, Consent & Third-Party Tracker Privacy Auditor",
+      "items": [
+        "Audits Set-Cookie hardening flags, CMP pre-consent gating, third-party tracker footprint, GPC support, and fingerprinting via src/audit-privacy-trackers.js",
+        "Workbench Audit Privacy & Trackers button, CLI privacy command (26th), and MCP keeview_privacy tool (21st)"
+      ]
+    },
     {
       "version": "1.30.0",
       "title": "Accessibility (WCAG 2.2) Quick-Scan",
