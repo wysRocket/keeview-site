@@ -1,5 +1,5 @@
 {
-  "version": "1.48.0",
+  "version": "1.49.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.49.0",
+      "title": "DNS/IPv6 Dual-Stack Failover + Cookie-Banner Dark-Pattern & GPC Transparency",
+      "items": [
+        "Audits IPv6 AAAA dual-stack, Anycast NS redundancy, DNSSEC, CAA & multi-region failover via src/audit-dns-failover.js",
+        "Audits Global Privacy Control (Sec-GPC), symmetric Accept/Reject buttons, zero pre-checked toggles & privacy DSR links via src/audit-consent-ux.js",
+        "Workbench buttons, CLI dns-failover & consent-ux commands (55th & 56th), and MCP keeview_dns_failover & keeview_consent_ux tools (50th & 51st)"
+      ]
+    },
     {
       "version": "1.48.0",
       "title": "RFC 9116 security.txt Disclosure + Cross-Origin Isolation (COOP/COEP/CORP) & Wasm",
