@@ -1,5 +1,5 @@
 {
-  "version": "1.46.0",
+  "version": "1.47.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.47.0",
+      "title": "WAF, Bot Management & DDoS Resilience + Social OpenGraph & Rich-Preview Auditor",
+      "items": [
+        "Audits edge WAF blocking, origin IP shielding, auth/API rate limits, OWASP rules & bot challenges via src/audit-waf-ddos.js",
+        "Audits OpenGraph 1200x630 images, X/Twitter Cards, og:image:alt accessibility & canonical parity via src/audit-social-cards.js",
+        "Workbench buttons, CLI waf-ddos & social-cards commands (51st & 52nd), and MCP keeview_waf_ddos & keeview_social_cards tools (46th & 47th)"
+      ]
+    },
     {
       "version": "1.46.0",
       "title": "Media & Image Optimization (AVIF/WebP & CLS) + Mobile UX & Tap-Target Readiness",
