@@ -1,5 +1,5 @@
 {
-  "version": "1.31.0",
+  "version": "1.32.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,14 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.32.0",
+      "title": "Core Web Vitals & Asset Budget Analyzer",
+      "items": [
+        "Grades LCP, INP, CLS, TTFB and per-resource transfer budgets (JS/CSS/images/fonts/requests) via src/audit-perf-budget.js",
+        "Workbench Analyze CWV & Budgets button, CLI perf-budget command (27th), and MCP keeview_perf_budget tool (22nd)"
+      ]
+    },
     {
       "version": "1.31.0",
       "title": "Cookie, Consent & Third-Party Tracker Privacy Auditor",
