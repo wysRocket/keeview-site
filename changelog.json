@@ -1,5 +1,5 @@
 {
-  "version": "1.43.0",
+  "version": "1.44.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.44.0",
+      "title": "Auth, Session Cookie & OAuth/OIDC Hygiene + Web Fonts, CRP & LCP Hints",
+      "items": [
+        "Audits session cookie HttpOnly/Secure/SameSite flags, OAuth 2.1 PKCE, state/nonce, strict redirect_uri & Passkeys via src/audit-auth-session.js",
+        "Audits render-blocking assets, LCP preload/fetchpriority, lazy-LCP anti-patterns, WOFF2 self-hosting & critical CSS via src/audit-crp-fonts.js",
+        "Workbench buttons, CLI auth-session & crp-fonts commands (45th & 46th), and MCP keeview_auth_session & keeview_crp_fonts tools (40th & 41st)"
+      ]
+    },
     {
       "version": "1.43.0",
       "title": "PCI-DSS v4.0 Checkout Integrity + Status Page & Webhook Readiness",
