@@ -1,5 +1,5 @@
 {
-  "version": "1.27.0",
+  "version": "1.28.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,14 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.28.0",
+      "title": "Remediation Priority Matrix (Impact vs. Effort)",
+      "items": [
+        "Auto-prioritizes security header, AI bot/llms.txt, and audit gaps into Quick Wins, Strategic, Fill-Ins & Defer via src/audit-remediation.js",
+        "Workbench Build Remediation Matrix button, CLI remediate command (23rd), and MCP keeview_remediate tool (18th)"
+      ]
+    },
     {
       "version": "1.27.0",
       "title": "AI Bot & llms.txt / robots.txt Readiness Auditor",
