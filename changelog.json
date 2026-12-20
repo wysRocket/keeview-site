@@ -1,5 +1,5 @@
 {
-  "version": "1.29.0",
+  "version": "1.30.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,14 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.30.0",
+      "title": "Accessibility (WCAG 2.2) Quick-Scan",
+      "items": [
+        "Evaluates alt text, form labels, sRGB contrast ratios, landmarks/lang, heading order, interactive names, and 24px target sizes via src/audit-a11y.js",
+        "Workbench Run WCAG 2.2 A11y Scan button, CLI a11y command (25th), and MCP keeview_a11y tool (20th)"
+      ]
+    },
     {
       "version": "1.29.0",
       "title": "SEO & Structured Data (JSON-LD / OpenGraph / Canonical) Validator",
