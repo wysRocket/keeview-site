@@ -1,5 +1,5 @@
 {
-  "version": "1.39.0",
+  "version": "1.40.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.40.0",
+      "title": "CSP Directive Linter + Crawl Budget & Sitemap/Robots Auditor",
+      "items": [
+        "Lints Content-Security-Policy directives, flags unsafe-inline/unsafe-eval/wildcards & builds strict nonce-ready policies via src/audit-csp-linter.js",
+        "Audits sitemap/robots conflicts, non-200/noindex sitemap URLs, orphan pages, param traps & crawl depth via src/audit-crawl-budget.js",
+        "Workbench buttons, CLI csp-lint & crawl-budget commands (37th & 38th), and MCP keeview_csp_lint & keeview_crawl_budget tools (32nd & 33rd)"
+      ]
+    },
     {
       "version": "1.39.0",
       "title": "API Surface Hygiene + Executive Compliance Control Mapper",
