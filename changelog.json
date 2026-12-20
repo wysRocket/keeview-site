@@ -1,5 +1,5 @@
 {
-  "version": "1.25.0",
+  "version": "1.26.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,14 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.26.0",
+      "title": "CI Quality Gate, PR Comment Diff & JUnit XML Exporter",
+      "items": [
+        "Threshold & regression CI quality gate with collapsible PR Markdown diff and JUnit XML via src/audit-gate.js",
+        "Workbench Run CI Quality Gate button, CLI gate command (21st, real exit codes 0/1), and MCP keeview_gate tool (16th)"
+      ]
+    },
     {
       "version": "1.25.0",
       "title": "Security Header Grading Engine & SARIF 2.1.0 Export",
