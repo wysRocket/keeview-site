@@ -1,5 +1,5 @@
 {
-  "version": "1.40.0",
+  "version": "1.41.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.41.0",
+      "title": "Subdomain & CT Attack-Surface Monitor + HTTP/3 & Edge Caching Auditor",
+      "items": [
+        "Audits dangling CNAME takeover risks, shadow/staging subdomains, CAA records, CT issuers & cert expiry via src/audit-ct-surface.js",
+        "Evaluates HTTP/3/QUIC, Alt-Svc, edge cache hit ratio, TTFB, Brotli, immutable assets, SWR & Origin Shield via src/audit-edge-cache.js",
+        "Workbench buttons, CLI ct-surface & edge-cache commands (39th & 40th), and MCP keeview_ct_surface & keeview_edge_cache tools (34th & 35th)"
+      ]
+    },
     {
       "version": "1.40.0",
       "title": "CSP Directive Linter + Crawl Budget & Sitemap/Robots Auditor",
