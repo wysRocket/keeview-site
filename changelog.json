@@ -1,5 +1,5 @@
 {
-  "version": "1.38.0",
+  "version": "1.39.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.39.0",
+      "title": "API Surface Hygiene + Executive Compliance Control Mapper",
+      "items": [
+        "Audits OpenAPI/GraphQL introspection, CORS wildcard credentials, rate limits, unauth admin & debug endpoints via src/audit-api-surface.js",
+        "Maps web audit pillars to SOC 2, ISO 27001, GDPR & WCAG 2.2 control readiness via src/audit-compliance-map.js",
+        "Workbench buttons, CLI api-surface & compliance-map commands (35th & 36th), and MCP keeview_api_surface & keeview_compliance_map tools (30th & 31st)"
+      ]
+    },
     {
       "version": "1.38.0",
       "title": "PWA & Offline Readiness + Internationalization (hreflang) Auditors",
