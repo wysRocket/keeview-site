@@ -1,0 +1,59 @@
+{
+  "version": "1.23.0",
+  "generatedAt": "2026-12-20",
+  "permissionsCount": 6,
+  "permissions": [
+    "tabs",
+    "webRequest",
+    "storage",
+    "alarms",
+    "contextMenus",
+    "sidePanel"
+  ],
+  "releases": [
+    {
+      "version": "1.23.0",
+      "title": "Post-Install Welcome, What's-New Card & Public Changelog Feed",
+      "items": [
+        "Zero-permission Welcome & What's-New card in Workbench with one-click Sample Tour",
+        "Machine-readable site/changelog.json feed indexed in releases.html and sitemap.xml"
+      ]
+    },
+    {
+      "version": "1.22.0",
+      "title": "Shareable Audit Permalinks & PWA Scorecard Viewer",
+      "items": [
+        "Zero-backend base64url #audit= permalinks via src/audit-share.js and Workbench Copy Share Link",
+        "Offline Companion PWA scorecard decoder, CLI share command (18th), and MCP keeview_share (13th)"
+      ]
+    },
+    {
+      "version": "1.21.0",
+      "title": "CI Surface Parity Enforcement",
+      "items": [
+        "Enforced npm run parity across both e2e-chromium.yml and release.yml workflows"
+      ]
+    },
+    {
+      "version": "1.20.0",
+      "title": "CLI Help & MCP Surface Parity Gate",
+      "items": [
+        "Added scripts/verify-parity.mjs ensuring version, CLI help, and MCP tool catalog alignment"
+      ]
+    },
+    {
+      "version": "1.17.0",
+      "title": "Deterministic Audit Badges & Embeddable Scorecards",
+      "items": [
+        "Zero-dependency flat SVG badges and Markdown/HTML embeds across Workbench, CLI, and MCP"
+      ]
+    },
+    {
+      "version": "1.16.0",
+      "title": "Interactive Audit Trend Sparklines & Regression Timeline",
+      "items": [
+        "CSP-safe inline SVG sparklines, regression markers, and formula-safe CSV exports"
+      ]
+    }
+  ]
+}
