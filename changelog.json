@@ -1,5 +1,5 @@
 {
-  "version": "1.35.0",
+  "version": "1.36.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,14 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.36.0",
+      "title": "Tech Stack & Supply-Chain Dependency Risk Auditor",
+      "items": [
+        "Audits third-party script SRI coverage, pinned CDN versions, EOL/deprecated frontend libs, known CVEs, source-map exposure & CSP script-src via src/audit-supply-chain.js",
+        "Workbench Audit Supply-Chain Risk button, CLI supply-chain command (31st), and MCP keeview_supply_chain tool (26th)"
+      ]
+    },
     {
       "version": "1.35.0",
       "title": "Broken Link & Redirect Chain Checker",
