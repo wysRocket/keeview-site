@@ -1,5 +1,5 @@
 {
-  "version": "1.41.0",
+  "version": "1.42.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.42.0",
+      "title": "Brand Impersonation Defense + Third-Party Tag Governance & Consent-Mode v2",
+      "items": [
+        "Audits lookalike domains, phishing-ready MX lookalikes, login clones, DMARC reject, BIMI/VMC & security.txt via src/audit-brand-defense.js",
+        "Audits pre-consent tag firing, Consent Mode v2 default-denied signals, unapproved vendors & main-thread budget via src/audit-tag-governance.js",
+        "Workbench buttons, CLI brand-defense & tag-governance commands (41st & 42nd), and MCP keeview_brand_defense & keeview_tag_governance tools (36th & 37th)"
+      ]
+    },
     {
       "version": "1.41.0",
       "title": "Subdomain & CT Attack-Surface Monitor + HTTP/3 & Edge Caching Auditor",
