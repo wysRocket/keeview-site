@@ -1,4 +1,4 @@
-const CACHE_NAME = "keeview-pwa-v1.26.0";
+const CACHE_NAME = "keeview-pwa-v1.27.0";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));

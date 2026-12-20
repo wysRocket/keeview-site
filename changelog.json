@@ -1,5 +1,5 @@
 {
-  "version": "1.26.0",
+  "version": "1.27.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,14 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.27.0",
+      "title": "AI Bot & llms.txt / robots.txt Readiness Auditor",
+      "items": [
+        "8-crawler robots.txt policy parser (GPTBot, ClaudeBot, Google-Extended, PerplexityBot, etc.) and llms.txt quality grader via src/audit-ai-bots.js",
+        "Workbench Audit AI Bots button, CLI ai-bots command (22nd), and MCP keeview_ai_bots tool (17th)"
+      ]
+    },
     {
       "version": "1.26.0",
       "title": "CI Quality Gate, PR Comment Diff & JUnit XML Exporter",
