@@ -1,5 +1,5 @@
 {
-  "version": "1.49.0",
+  "version": "1.50.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.50.0",
+      "title": "Service Worker Lifecycle & Web Push + Passkey/WebAuthn FIDO2 Readiness",
+      "items": [
+        "Audits versioned cache busting, activate cleanup, safe skipWaiting, VAPID Web Push & Background Sync via src/audit-sw-lifecycle.js",
+        "Audits WebAuthn passkeys, user verification, RP ID origin binding, conditional UI & recovery via src/audit-passkeys.js",
+        "Workbench buttons, CLI sw-lifecycle & passkeys commands (57th & 58th), and MCP keeview_sw_lifecycle & keeview_passkeys tools (52nd & 53rd)"
+      ]
+    },
     {
       "version": "1.49.0",
       "title": "DNS/IPv6 Dual-Stack Failover + Cookie-Banner Dark-Pattern & GPC Transparency",

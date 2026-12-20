@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Keeview v1.49.0 — Release Notes, Permissions &amp; Checksum Verification</title>
-  <meta name="description" content="Keeview v1.49.0 MV3 extension release highlights, 6-permission lock summary, and SHA-256 multi-store bundle verification.">
+  <title>Keeview v1.50.0 — Release Notes, Permissions &amp; Checksum Verification</title>
+  <meta name="description" content="Keeview v1.50.0 MV3 extension release highlights, 6-permission lock summary, and SHA-256 multi-store bundle verification.">
   <style>
     body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:#0f172a; color:#f8fafc; padding:24px 16px; line-height:1.55; }
     .wrap { max-width:820px; margin:0 auto; }
@@ -22,17 +22,17 @@
 <body>
   <div class="wrap">
     <div class="card">
-      <h1>Keeview v1.49.0 — Release &amp; Verification Hub</h1>
+      <h1>Keeview v1.50.0 — Release &amp; Verification Hub</h1>
       <p>Clean Semver GA track · MV3 · 6 locked permissions · 25 verified ASO locales · <a href="./">Home</a> · <a href="./pwa/">Companion PWA</a> · <a href="./changelog.json">changelog.json</a></p>
       <div><span class="pill" style="display:inline-block;margin:2px 6px 2px 0;padding:3px 8px;border:1px solid #334155;border-radius:999px">tabs</span><span class="pill" style="display:inline-block;margin:2px 6px 2px 0;padding:3px 8px;border:1px solid #334155;border-radius:999px">webRequest</span><span class="pill" style="display:inline-block;margin:2px 6px 2px 0;padding:3px 8px;border:1px solid #334155;border-radius:999px">storage</span><span class="pill" style="display:inline-block;margin:2px 6px 2px 0;padding:3px 8px;border:1px solid #334155;border-radius:999px">alarms</span><span class="pill" style="display:inline-block;margin:2px 6px 2px 0;padding:3px 8px;border:1px solid #334155;border-radius:999px">contextMenus</span><span class="pill" style="display:inline-block;margin:2px 6px 2px 0;padding:3px 8px;border:1px solid #334155;border-radius:999px">sidePanel</span></div>
     </div>
     <div class="card">
       <h2>Multi-Store Bundle Verification (SHA-256)</h2>
-      <p>Every tagged release ships five store packages (Chrome Web Store, Edge, Firefox, Safari, Fleet) alongside <code>keeview-1.49.0-SHA256SUMS.txt</code>:</p>
-      <pre>shasum -a 256 -c keeview-1.49.0-SHA256SUMS.txt</pre>
+      <p>Every tagged release ships five store packages (Chrome Web Store, Edge, Firefox, Safari, Fleet) alongside <code>keeview-1.50.0-SHA256SUMS.txt</code>:</p>
+      <pre>shasum -a 256 -c keeview-1.50.0-SHA256SUMS.txt</pre>
     </div>
     <div class="card">
-      <h2>Release Highlights (v1.0.0 – v1.49.0)</h2>
+      <h2>Release Highlights (v1.0.0 – v1.50.0)</h2>
       <ul>
       <li>v1.1.0 — Horizons 7–12 Intelligence Workbench &amp; Live Chromium E2E: Mounted the 6-tab Deep Intel Workbench (H7–H12) inside dashboard/dashboard.html with zero-dependency CDP E2E tests.</li>
       <li>v1.2.0 — Live Active-Tab DOM Capture &amp; Exports: Added one-click active-tab DOM capture and downloadable Encrypted Client Portal (.html), SOC 2/GDPR Pack (.json), and Battlecard (.md) exports.</li>
@@ -83,6 +83,7 @@
       <li>v1.47.0 — WAF/Bot/DDoS Resilience + Social Sharing, OpenGraph &amp; Rich-Preview Auditor: Added src/audit-waf-ddos.js + src/audit-social-cards.js, Workbench #hwWafDdosBtn/#hwSocialCardsBtn, CLI waf-ddos/social-cards (51st &amp; 52nd), and MCP keeview_waf_ddos/keeview_social_cards (46th &amp; 47th).</li>
       <li>v1.48.0 — RFC 9116 security.txt Disclosure + Cross-Origin Isolation (COOP/COEP/CORP) &amp; Wasm Auditor: Added src/audit-security-txt.js + src/audit-cross-origin-isolation.js, Workbench #hwSecurityTxtBtn/#hwCrossOriginIsoBtn, CLI security-txt/cross-origin-iso (53rd &amp; 54th), and MCP keeview_security_txt/keeview_cross_origin_iso (48th &amp; 49th).</li>
       <li>v1.49.0 — DNS/IPv6 Dual-Stack Failover + Cookie-Banner Dark-Pattern &amp; GPC Transparency Auditor: Added src/audit-dns-failover.js + src/audit-consent-ux.js, Workbench #hwDnsFailoverBtn/#hwConsentUxBtn, CLI dns-failover/consent-ux (55th &amp; 56th), and MCP keeview_dns_failover/keeview_consent_ux (50th &amp; 51st).</li>
+      <li>v1.50.0 — Service Worker Lifecycle &amp; Web Push + Passkey/WebAuthn FIDO2 Auditor: Added src/audit-sw-lifecycle.js + src/audit-passkeys.js, Workbench #hwSwLifecycleBtn/#hwPasskeysBtn, CLI sw-lifecycle/passkeys (57th &amp; 58th), and MCP keeview_sw_lifecycle/keeview_passkeys (52nd &amp; 53rd).</li>
       </ul>
     </div>
   </div>
