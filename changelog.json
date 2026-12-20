@@ -1,5 +1,5 @@
 {
-  "version": "1.24.0",
+  "version": "1.25.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,14 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.25.0",
+      "title": "Security Header Grading Engine & SARIF 2.1.0 Export",
+      "items": [
+        "7-rule HTTP security header grading (CSP, HSTS, XCTO, XFO, RP, PP, COOP) + SARIF 2.1.0 export via src/audit-security-headers.js",
+        "Workbench Grade Security Headers button, CLI headers command (20th), and MCP keeview_headers tool (15th)"
+      ]
+    },
     {
       "version": "1.24.0",
       "title": "Watchlist Webhook Digest Formatter (Slack, Discord & Teams)",
