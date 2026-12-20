@@ -1,5 +1,5 @@
 {
-  "version": "1.42.0",
+  "version": "1.43.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.43.0",
+      "title": "PCI-DSS v4.0 Checkout Integrity + Status Page & Webhook Readiness",
+      "items": [
+        "Audits PCI-DSS v4.0 6.4.3/11.6.1 script inventory, hosted payment fields, tamper detection, SRI & form-action via src/audit-pci-checkout.js",
+        "Audits independent public status pages, postmortems, HMAC webhook signatures, replay guards & idempotency via src/audit-status-webhooks.js",
+        "Workbench buttons, CLI pci-checkout & status-webhooks commands (43rd & 44th), and MCP keeview_pci_checkout & keeview_status_webhooks tools (38th & 39th)"
+      ]
+    },
     {
       "version": "1.42.0",
       "title": "Brand Impersonation Defense + Third-Party Tag Governance & Consent-Mode v2",
