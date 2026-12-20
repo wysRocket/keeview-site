@@ -1,5 +1,5 @@
 {
-  "version": "1.47.0",
+  "version": "1.48.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.48.0",
+      "title": "RFC 9116 security.txt Disclosure + Cross-Origin Isolation (COOP/COEP/CORP) & Wasm",
+      "items": [
+        "Audits /.well-known/security.txt, Contact, unexpired Expires, PGP key, disclosure policy & Safe Harbor via src/audit-security-txt.js",
+        "Audits COOP/COEP/CORP isolation headers, SharedArrayBuffer readiness, application/wasm MIME & Origin-Agent-Cluster via src/audit-cross-origin-isolation.js",
+        "Workbench buttons, CLI security-txt & cross-origin-iso commands (53rd & 54th), and MCP keeview_security_txt & keeview_cross_origin_iso tools (48th & 49th)"
+      ]
+    },
     {
       "version": "1.47.0",
       "title": "WAF, Bot Management & DDoS Resilience + Social OpenGraph & Rich-Preview Auditor",
