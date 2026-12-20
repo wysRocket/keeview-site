@@ -1,5 +1,5 @@
 {
-  "version": "1.44.0",
+  "version": "1.45.0",
   "generatedAt": "2026-12-20",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.45.0",
+      "title": "WebSocket & SSE Real-Time Security + Error-Page, Source-Map & Debug Hygiene",
+      "items": [
+        "Audits WSS-only transport, CSWSH Origin validation, upgrade auth, frame/rate limits & heartbeats via src/audit-realtime-transport.js",
+        "Audits 5xx stack-trace leaks, exposed debug/dotfile routes, public .map source maps & server banners via src/audit-debug-hygiene.js",
+        "Workbench buttons, CLI realtime-transport & debug-hygiene commands (47th & 48th), and MCP keeview_realtime_transport & keeview_debug_hygiene tools (42nd & 43rd)"
+      ]
+    },
     {
       "version": "1.44.0",
       "title": "Auth, Session Cookie & OAuth/OIDC Hygiene + Web Fonts, CRP & LCP Hints",
