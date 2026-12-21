@@ -1,6 +1,6 @@
 {
-  "version": "1.50.0",
-  "generatedAt": "2026-12-20",
+  "version": "1.51.0",
+  "generatedAt": "2026-12-21",
   "permissionsCount": 6,
   "permissions": [
     "tabs",
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "1.51.0",
+      "title": "Telemetry/RUM Privacy Hygiene + Executive 50-Movement Master Scorecard",
+      "items": [
+        "Audits OpenTelemetry/RUM PII scrubbing, first-party ingestion proxy, sampling caps & consent gating via src/audit-telemetry-rum.js",
+        "Aggregates all 50 movements across 6 executive posture pillars into a Board-Ready scorecard via src/audit-master-scorecard.js",
+        "Workbench buttons, CLI telemetry-rum & master-scorecard commands (59th & 60th), and MCP keeview_telemetry_rum & keeview_master_scorecard tools (54th & 55th)"
+      ]
+    },
     {
       "version": "1.50.0",
       "title": "Service Worker Lifecycle & Web Push + Passkey/WebAuthn FIDO2 Readiness",

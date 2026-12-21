@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://keeview.app/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://keeview.app/benchmarks.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://keeview.app/detectors.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://keeview.app/releases.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://keeview.app/changelog.json</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://keeview.app/registry.json</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://keeview.app/pwa/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://keeview.app/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://keeview.app/benchmarks.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://keeview.app/detectors.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://keeview.app/releases.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://keeview.app/changelog.json</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://keeview.app/registry.json</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://keeview.app/pwa/</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
