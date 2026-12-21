@@ -1,5 +1,5 @@
 {
-  "version": "1.51.0",
+  "version": "2.0.0",
   "generatedAt": "2026-12-21",
   "permissionsCount": 6,
   "permissions": [
@@ -11,6 +11,15 @@
     "sidePanel"
   ],
   "releases": [
+    {
+      "version": "2.0.0",
+      "title": "Keeview 2.0 — Unified Cross-Pillar Auto-Scoring Suite",
+      "items": [
+        "One-click Unified Auto-Scoring Engine (src/audit-unified-suite.js) running Security, Privacy, Performance, Reliability, SEO & Accessibility auditors together",
+        "Automatically feeds pillar scores and critical blockers into the Executive 50-Movement Master Scorecard with severity-ranked remediation queue",
+        "Workbench #hwUnifiedSuiteBtn, CLI unified-suite command (61st), and MCP keeview_unified_suite tool (56th) with zero new manifest permissions"
+      ]
+    },
     {
       "version": "1.51.0",
       "title": "Telemetry/RUM Privacy Hygiene + Executive 50-Movement Master Scorecard",
